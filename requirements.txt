@@ -1,0 +1,15 @@
+# Top-level packages of the environment the results come from (Ubuntu under WSL2, Python 3.14.4).
+# requirements.lock.txt lists every package that environment held.
+torch==2.13.0
+numpy==2.3.5
+scipy==1.18.0
+matplotlib==3.10.9
+h5py==3.16.0
+dynesty==3.0.0
+nautilus-sampler==1.0.6
+cobaya==3.6.2
+camb==2.0.5
+getdist==1.7.7
+zuko==1.6.0
+iminuit==2.33.0
+act_dr6_lenslike==1.2.1  # stage 3, installed with --no-deps: it also lists pytest, which only its own tests need
