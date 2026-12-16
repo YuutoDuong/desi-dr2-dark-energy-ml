@@ -1,0 +1,6 @@
+__pycache__/
+data/
+results/
+logs/
+tmp/
+requirements.installed.txt
