@@ -14,7 +14,7 @@ In 2025 the DESI collaboration reported (arXiv 2503.14738) that dark energy that
 - With DESI, the CMB and one of the other two supernova samples, the odds are about 4 to 1 for ΛCDM (Pantheon+) or 14 to 1 for evolving dark energy (Union3).
 - Without any supernovae, DESI + CMB gives 3.1σ and odds of only 3 to 1. Without the CMB lensing data, even those odds are gone.
 
-**Two results go beyond the DESI paper.** The recalibrated DES supernovae came out after it. Combining them with DESI and DESI's CMB data we find w0 = −0.805 ± 0.056, wa = −0.73 (+0.23 −0.20) and 3.3σ. The DES team, with a different set of CMB data, finds −0.803 ± 0.054, −0.72 ± 0.21 and 3.2σ (arXiv 2511.07517), so the two agree. The published Bayes factors (Ong, Yallup and Handley) use older CMB data than DESI. With their data we recover their values; with DESI's data the result for DESI + CMB changes sign, from ln B = −0.6 to +1.0. A short search turned up no published value for that case.
+**Two results go beyond the DESI paper.** The recalibrated DES supernovae came out after it. Combining them with DESI and DESI's CMB data we find w0 = −0.805 ± 0.056, wa = −0.73 (+0.23 −0.20) and 3.3σ. The DES team, with a different set of CMB data, finds −0.803 ± 0.054, −0.72 ± 0.21 and 3.2σ (arXiv 2511.07517), and an independent analysis of the same data as ours finds −0.804 ± 0.056 and −0.735 ± 0.220 (arXiv 2609.10567), so all three agree. The published Bayes factors (Ong, Yallup and Handley) use older CMB data than DESI. With their data we recover their values; with DESI's data the result for DESI + CMB changes sign, from ln B = −0.6 to +1.0. A short search turned up no published value for that case.
 
 {{main}}
 
@@ -91,7 +91,7 @@ Figure: left, the error of the spectrum networks on test spectra against the lim
 
 {{cmb}}
 
-In all five combinations DESI published, the means agree within 0.04σ and the widths within 6%. "Exact" means that samples of the networks' posterior were weighted again with CAMB and the published likelihood code. The last row uses the recalibrated DES supernovae (DES-Dovekie), which the DESI paper does not have. The DES team's own result with other CMB data (Planck, ACT and SPT) is w0 = −0.803 ± 0.054 and wa = −0.72 ± 0.21, the same within about 0.05σ. In ΛCDM, DESI + CMB gives Ωm = 0.3026 ± 0.0036 and H0 = 68.18 ± 0.28; DESI has 0.3027 ± 0.0036 and 68.17 ± 0.28.
+In all five combinations DESI published, the means agree within 0.04σ and the widths within 6%. "Exact" means that samples of the networks' posterior were weighted again with CAMB and the published likelihood code. The last row uses the recalibrated DES supernovae (DES-Dovekie), which the DESI paper does not have. The DES team's own result with other CMB data (Planck, ACT and SPT) is w0 = −0.803 ± 0.054 and wa = −0.72 ± 0.21, the same within about 0.05σ. An independent analysis of the same data (arXiv 2609.10567) finds w0 = −0.804 ± 0.056, wa = −0.735 ± 0.220, Ωm = 0.3135 ± 0.0054 and H0 = 67.32 ± 0.55. In ΛCDM, DESI + CMB gives Ωm = 0.3026 ± 0.0036 and H0 = 68.18 ± 0.28; DESI has 0.3027 ± 0.0036 and 68.17 ± 0.28.
 
 ![Parameters](figures/fig_parameters.png)
 
@@ -153,7 +153,7 @@ Taken together, four of the six combinations with the full CMB data lean towards
 - Only one form of evolution was tested, w0 + wa (1 − a), in a flat universe with neutrino masses adding up to 0.06 eV.
 - ln B depends on the priors of w0 and wa. We used DESI's.
 - The posterior and evidence networks are trained for one set of covariances; new data need new training (one to two hours per combination). The spectrum networks are valid only inside the region they were trained on; at least 99.7% of every posterior here lies inside it.
-- For DES-Dovekie with DESI's CMB data the only published comparison uses other CMB data (DES: 3.2σ and, in its own estimate, odds of about 5 to 1; ours 3.3σ and 1.5 to 1 with DESI's priors).
+- For DES-Dovekie with DESI's CMB data a short search found no published Bayes factor. The DES team's own estimate, with other CMB data, is 3.2σ and odds of about 5 to 1; ours is 3.3σ and 1.5 to 1 with DESI's priors.
 - The simulated test of Wilks' rule was done for the distance-only combinations, not for the full CMB.
 
 ## 8. Code and how to run it again
@@ -171,5 +171,6 @@ The code is in `scripts/`, numbered in the order of use, and the [README](../REA
 - DESI DR2: [arXiv 2503.14738](https://arxiv.org/abs/2503.14738), and the public run files at [data.desi.lbl.gov](https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/).
 - Bayes factors: Ong, Yallup and Handley, [arXiv 2511.10631](https://arxiv.org/abs/2511.10631) and [arXiv 2603.05472](https://arxiv.org/abs/2603.05472).
 - Recalibrated DES supernovae: [arXiv 2511.07517](https://arxiv.org/abs/2511.07517).
+- Independent analysis with the recalibrated DES supernovae: [arXiv 2609.10567](https://arxiv.org/abs/2609.10567).
 - Planck PR4 spectra (CamSpec): [arXiv 2205.10869](https://arxiv.org/abs/2205.10869). Planck + ACT lensing: ACT DR6, [NASA LAMBDA](https://lambda.gsfc.nasa.gov/data/suborbital/ACT/ACT_dr6/likelihood/data/).
 - Codes: Cobaya 3.6.2, CAMB 2.0.5, nautilus, dynesty, GetDist, PyTorch, zuko.
